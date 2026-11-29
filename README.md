@@ -1,51 +1,64 @@
-# 🐍 Projeto de Verificação de Idade
+<div align="center">
 
-Projeto iniciante desenvolvido em **Python** para praticar lógica de programação, entrada de dados e estruturas condicionais.
+# 🐍 Verificador de Idade
 
-## 📌 Sobre o projeto
+**Meu primeiro exercício de lógica de programação com Python**
 
-O programa solicita a idade informada pelo usuário e utiliza uma condição para indicar se a pessoa é maior ou menor de idade.
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Nível-Iniciante-brightgreen?style=for-the-badge" />
 
-A proposta é simples: transformar conceitos básicos estudados em sala de aula em um pequeno programa funcional.
+</div>
+
+---
+
+## 💡 Sobre o projeto
+
+Um programa simples que recebe a idade informada pelo usuário e utiliza uma estrutura condicional para indicar se a pessoa é maior ou menor de idade.
+
+O objetivo é transformar os primeiros conceitos estudados em sala de aula em um programa funcional.
 
 ## 🧠 Conceitos praticados
 
-- Variáveis
-- Entrada e saída de dados
+- Variáveis e tipos de dados
+- Entrada e saída com `input()` e `print()`
 - Conversão de dados
 - Operadores relacionais
 - Estruturas condicionais (`if` e `else`)
 - Lógica de programação
 
-## 🛠️ Tecnologia
+## ⚙️ Tecnologias
 
-- **Python**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ## ▶️ Como executar
 
-1. Tenha o Python instalado.
-2. Clone este repositório:
-   ```bash
-   git clone https://github.com/isaacoliveirapizo89-bot/projeto-idade-usando-pyton--nivel--iniciante.git
-   ```
-3. Abra a pasta do projeto no terminal.
-4. Execute o arquivo principal:
-   ```bash
-   python idade.py
-   ```
+1. Instale o [Python](https://www.python.org/downloads/).
+2. Clone o repositório:
 
-> Se o arquivo principal tiver outro nome na sua versão local, substitua `idade.py` pelo nome correto.
+```bash
+git clone https://github.com/isaacoliveirapizo89-bot/projeto-idade-usando-pyton--nivel--iniciante.git
+```
 
-## 💡 Possíveis melhorias
+3. Entre na pasta do projeto.
+4. Execute o arquivo:
 
-- Validar entradas para impedir valores inválidos.
-- Tratar erros de digitação.
-- Melhorar as mensagens exibidas ao usuário.
-- Criar testes para diferentes idades.
+```bash
+python "projeto idade .py"
+```
+
+> No Windows, você também pode usar `py "projeto idade .py"`.
+
+## 🔭 Ideias para evoluir
+
+- Validar entradas que não sejam números.
+- Tratar idades negativas.
+- Melhorar as mensagens exibidas.
+- Testar diferentes valores.
+
+## 📌 Status
+
+<img src="https://img.shields.io/badge/Status-Projeto%20de%20estudo-blue?style=flat-square" />
 
 ## 👨‍💻 Autor
 
-**Isaac Oliveira Pizo**  
-Estudante do Ensino Médio e do curso técnico em Desenvolvimento de Sistemas.
-
-Projeto desenvolvido para fins de estudo e prática de programação.
+**Isaac Oliveira Pizo** · Estudante de Desenvolvimento de Sistemas
